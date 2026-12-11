@@ -1,0 +1,28 @@
+# Entornos de Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Cachés y archivos compilados
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Construcción, cobertura y archivos temporales
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+*.tmp
+*.swp
+*.log
+*~
+.DS_Store
+Thumbs.db
